@@ -14,7 +14,7 @@
 - 터미널 프로그램
 - Git 
 # asset unpack 하기
-번역을 시작하려면, 게임의 원본 asset 폴더가 필요합니다. 이를 사용하기 위해서는 게임 폴더에 있는 asset을 압축 해제해야 합니다.\
+번역을 시작하려면, 게임의 원본 asset 폴더가 필요합니다. 이를 사용하기 위해서는 게임 폴더에 있는 asset을 압축 해제해야 합니다.
 ### Windows
 1.스타바운드 메인 폴더에 들어갑니다.\
 2.배경에 [Shift]+[우클릭]을 해서 나온 드롭다운 메뉴에서 "여기에 Powershell 창 열기"를 클릭해줍니다.\
@@ -42,15 +42,15 @@ Clone을 클릭하시면 소스 코드가 받아집니다.\
 ![6](https://user-images.githubusercontent.com/47267045/78336309-21da0000-75ca-11ea-87df-79765a0f6a4e.png)\
 ### Other
 원하는 위치에서 터미널을 실행시켜주시고, 해당 커맨드를 입력해주세요.\
-`git clone https://github.com/wb1016/sb_korpatch.git`\
-\
+`git clone https://github.com/wb1016/sb_korpatch.git`
+
 ## Extras
 ### 기존 한국어 패치 받기
-[이 페이지](https://drive.google.com/file/d/0B5jqW_3JCyKgdmdkbVh6Wk5YRU0/view?usp=sharing)에서 기존의 한국어 패치를 받아주세요. 참고용으로 사용하시면 좋습니다. 단, 그대로 사용하지 말아주세요. 면밀히 검토 후 소스에 삽입 바랍니다.\
-\
+[이 페이지](https://drive.google.com/file/d/0B5jqW_3JCyKgdmdkbVh6Wk5YRU0/view?usp=sharing)에서 기존의 한국어 패치를 받아주세요. 참고용으로 사용하시면 좋습니다. 단, 그대로 사용하지 말아주세요. 면밀히 검토 후 소스에 삽입 바랍니다.
+
 ### (Windows)확장자 표시 설정하기
 윈도우 탐색기에서 파일 확장자를 표시하도록 성정해야 작업이 수월해집니다.\
 탐색기를 열고 [보기]를 클릭합니다.\
 ![7](https://user-images.githubusercontent.com/47267045/78336313-230b2d00-75ca-11ea-92f3-142d24595190.png)\
-'파일 확장명' 체크박스를 체크합니다.
+'파일 확장명' 체크박스를 체크합니다.\
 ![8](https://user-images.githubusercontent.com/47267045/78337185-906b8d80-75cb-11ea-81cc-a81d68c85f5e.png)
