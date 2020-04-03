@@ -39,7 +39,7 @@
 Clone Existing Repository를 클릭하고, Source Location에는`https://github.com/wb1016/sb_korpatch.git`를 입력해주시고,Target Directory 에는 git을 여신 폴더를 입력하세요.
 Clone을 클릭하시면 소스 코드가 받아집니다.\
 ![5](https://user-images.githubusercontent.com/47267045/78336306-20103c80-75ca-11ea-996a-65beea869603.png)\
-![6](https://user-images.githubusercontent.com/47267045/78336309-21da0000-75ca-11ea-87df-79765a0f6a4e.png)\
+![6](https://user-images.githubusercontent.com/47267045/78336309-21da0000-75ca-11ea-87df-79765a0f6a4e.png)
 ### Other
 원하는 위치에서 터미널을 실행시켜주시고, 해당 커맨드를 입력해주세요.\
 `git clone https://github.com/wb1016/sb_korpatch.git`
