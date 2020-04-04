@@ -5,4 +5,5 @@
 [[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1653383122)]
 
 ## 가이드
-[개발환경 구축하기](https://github.com/wb1016/sb_korpatch/wiki/Startup)
+[개발환경 구축하기](https://github.com/wb1016/sb_korpatch/wiki/Startup)\
+[유니코드 변환하기](https://github.com/wb1016/sb_korpatch/wiki/%EC%9C%A0%EB%8B%88%EC%BD%94%EB%93%9C-%EC%9D%B8%EC%BD%94%EB%94%A9%ED%95%98%EA%B8%B0)
