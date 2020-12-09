@@ -32,7 +32,10 @@
 이후 게임 폴더에 unpackedassets 폴더가 생길겁니다. 이 폴더를 원하는 곳으로 옮겨줍니다.
 
 # 본 한국어 패치 소스 받기
-### Windows
+### Git CLI
+원하는 위치에서 터미널을 실행시켜주시고, 해당 커맨드를 입력해주세요.\
+`git clone https://github.com/wb1016/sb_korpatch.git`
+### Git GUI
 사용하기 편한 폴더를 열어주시고 배경을 우클릭 하시면 “Git GUI here”가 있습니다.(git 필요)\
 ![4](https://user-images.githubusercontent.com/47267045/78336295-1c7cb580-75ca-11ea-993c-6aacfc5a14b1.png)\
 \
@@ -40,9 +43,6 @@ Clone Existing Repository를 클릭하고, Source Location에는`https://github.
 Clone을 클릭하시면 소스 코드가 받아집니다.\
 ![5](https://user-images.githubusercontent.com/47267045/78336306-20103c80-75ca-11ea-996a-65beea869603.png)\
 ![6](https://user-images.githubusercontent.com/47267045/78336309-21da0000-75ca-11ea-87df-79765a0f6a4e.png)
-### Other
-원하는 위치에서 터미널을 실행시켜주시고, 해당 커맨드를 입력해주세요.\
-`git clone https://github.com/wb1016/sb_korpatch.git`
 
 ## Extras
 ### 기존 한국어 패치 받기
