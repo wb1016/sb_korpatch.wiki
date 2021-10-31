@@ -12,7 +12,7 @@
 ![smart](https://user-images.githubusercontent.com/47267045/104487410-66da9a80-5610-11eb-87d9-bd9adcebd182.PNG)
 
 ## 글자가 UI를 벗어나요
-[github.com/wb1016/sb_korpatch/issues/43](#43)\
+[#43](github.com/wb1016/sb_korpatch/issues/43)\
 ![layout-broken](https://user-images.githubusercontent.com/66473940/124379888-a5fec400-dcf4-11eb-9185-e19e2ae24a48.png)\
 해상도에 따라 사진처럼 글자가 UI를 벗어나는 문제가 일어날 수 있습니다. 스타바운드의 UI 레이아웃은 완전히 고정되어 있기 때문입니다. UI를 크게 만들어주는 Extended GUI 모드를 사용하면 해결할 수 있습니다.\
 [이 모음집](https://steamcommunity.com/id/userprofileurl/myworkshopfiles/?section=collections&appid=211820)에서 현재 자신의 환경에 맞는 모드를 선택하여 설치해주세요.
